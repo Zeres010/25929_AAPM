@@ -53,7 +53,7 @@
 		"compilationTarget": {
 			"contracts/21_Teleton.sol": "Teleton"
 		},
-		"evmVersion": "osaka",
+		"evmVersion": "paris",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
